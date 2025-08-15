@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOGO DO DETETIVE ANIMAL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>JOGO DO DETETIVE ANIMAL</h1>
+        <p class="instrucoes">OLÁ, PEQUENO DETETIVE! ESTÁ PRONTO PARA UMA AVENTURA CHEIA DE ANIMAIS?</p>
+        <p class="instrucoes">ESCREVA O NOME DO ANIMAL QUE VOCÊ VÊ NA IMAGEM. VAMOS LÁ!</p>
+
+        <button id="startButton">INICIAR JOGO</button>
+
+        <div id="gameArea" style="display: none;">
+            <img id="animalImage" src="" alt="IMAGEM DO ANIMAL">
+            <input type="text" id="animalInput" placeholder="DIGITE O NOME AQUI" autocomplete="off">
+            <button id="submitButton">ENVIAR RESPOSTA</button>
+            <p id="feedbackMessage"></p>
+        </div>
+
+        <div id="resultsArea" style="display: none;">
+            <h2>RESULTADOS FINAIS!</h2>
+            <p>TOTAL DE ACERTOS: <span id="correctCount">0</span></p>
+            <p>TOTAL DE ERROS: <span id="errorCount">0</span></p>
+            <p>SEU TEMPO: <span id="timeTaken">0</span> SEGUNDOS</p>
+            <button id="restartButton">JOGAR NOVAMENTE</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

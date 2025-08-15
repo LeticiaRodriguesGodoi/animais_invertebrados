@@ -1,0 +1,93 @@
+body {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    background-color: #f0f8ff; /* AZUL CLARO */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+    text-align: center;
+    text-transform: uppercase; /* TUDO EM CAIXA ALTA */
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 600px;
+    border: 5px solid #ffcc00; /* BORDA AMARELA */
+}
+
+h1 {
+    color: #ff6347; /* LARANJA AVERMELHADO */
+    margin-bottom: 20px;
+    font-size: 2.5em;
+}
+
+.instrucoes {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+button {
+    background-color: #4CAF50; /* VERDE */
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #45a049; /* VERDE MAIS ESCURO */
+}
+
+#animalImage {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border: 3px solid #6a5acd; /* AZUL ARDÓSIA */
+    border-radius: 10px;
+}
+
+#animalInput {
+    padding: 12px;
+    width: calc(100% - 24px);
+    max-width: 300px;
+    margin-bottom: 15px;
+    border: 2px solid #6a5acd; /* AZUL ARDÓSIA */
+    border-radius: 8px;
+    font-size: 1.1em;
+    text-align: center;
+    text-transform: uppercase; /* TUDO EM CAIXA ALTA */
+}
+
+#feedbackMessage {
+    margin-top: 15px;
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #ff6347; /* LARANJA AVERMELHADO */
+}
+
+#resultsArea h2 {
+    color: #4CAF50; /* VERDE */
+    margin-bottom: 15px;
+}
+
+#resultsArea p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+#resultsArea span {
+    font-weight: bold;
+    color: #6a5acd; /* AZUL ARDÓSIA */
+}
